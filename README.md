@@ -6,7 +6,10 @@ Sistema de gerenciamento de biblioteca desenvolvido em **Java 21**, utilizando *
 
 O projeto foi desenvolvido como peça de portfólio com o objetivo de aplicar conceitos utilizados no desenvolvimento back-end de aplicações reais, priorizando organização do código, separação de responsabilidades, regras de negócio, integridade dos dados, tratamento de exceções, testes e boas práticas de programação.
 
-![Representação do Sistema de Biblioteca](docs/images/Representacao01.png)
+<img width="582" height="730" alt="Representacao01" src="https://github.com/user-attachments/assets/87bc43ac-3284-4a7d-8a7e-13ca835a5c33" />
+
+<img width="977" height="327" alt="Representacao02" src="https://github.com/user-attachments/assets/497fea3f-6d23-43e7-a544-447b786252b1" />
+
 
 ---
 
