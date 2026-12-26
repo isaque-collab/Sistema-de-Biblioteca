@@ -6,6 +6,8 @@ Sistema de gerenciamento de biblioteca desenvolvido em **Java 21**, utilizando *
 
 O projeto foi desenvolvido como peça de portfólio com o objetivo de aplicar conceitos utilizados no desenvolvimento back-end de aplicações reais, priorizando organização do código, separação de responsabilidades, regras de negócio, integridade dos dados, tratamento de exceções, testes e boas práticas de programação.
 
+![Representação do Sistema de Biblioteca](docs/images/Representacao01.png)
+
 ---
 
 ## Objetivo
