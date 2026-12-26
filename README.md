@@ -479,8 +479,8 @@ O projeto utiliza **MySQL** como banco de dados relacional.
 O script de criação do banco está localizado em:
 
 ```text
-database/
-└── schema.sql
+src/
+└──main/java/br/com/biblioteca/database/schema.sql
 ```
 
 O banco possui:
@@ -519,7 +519,6 @@ src/
 │   ├── java/
 │   │   └── br/com/biblioteca/
 │   │       ├── app/
-│   │       ├── config/
 │   │       ├── database/
 │   │       ├── dto/
 │   │       ├── enums/
@@ -535,7 +534,6 @@ src/
 │
 └── test/
     └── java/
-        ├── integration/
         ├── service/
         ├── strategy/
         └── manual/
